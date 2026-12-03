@@ -22,6 +22,7 @@ entity monofrequency is
     -- Outputs
     o_sens_crois : out   std_logic;
     o_data       : out   std_logic_vector(6 downto 0);
+    -- Mux Resistor
     o_r_329      : out   std_logic;
     o_r_246      : out   std_logic;
     o_r_196      : out   std_logic;
